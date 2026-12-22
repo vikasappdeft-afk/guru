@@ -1,0 +1,23 @@
+[
+  {
+    "id": "shipping",
+    "url": "/shipping",
+    "title": "Shipping and delivery",
+    "text": "We ship to every address in the United States. Standard delivery takes 3 to 5 working days and is free on orders over $50. Express delivery takes 1 to 2 working days and costs $12. You get a tracking link by email as soon as your order leaves the warehouse.",
+    "updatedAt": "2026-11-02"
+  },
+  {
+    "id": "returns",
+    "url": "/returns",
+    "title": "Returns and refunds",
+    "text": "Our returns policy is simple. You can return any unused item within 30 days of delivery. Start a return from your account page and print the free label. Refunds go back to the original payment method within 5 working days of the item reaching us. Sale items can be exchanged but not refunded.",
+    "updatedAt": "2026-09-14"
+  },
+  {
+    "id": "warranty",
+    "url": "/warranty",
+    "title": "Warranty",
+    "text": "Every kettle and toaster comes with a two year warranty against manufacturing faults. Keep your order number, because we ask for it when you make a claim. The warranty does not cover damage from dropping the product or using it with the wrong voltage.",
+    "updatedAt": "2026-03-01"
+  }
+]
