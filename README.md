@@ -69,6 +69,22 @@ Selected modules and examples. Click to expand.
 
 </details>
 
+## Run it
+
+Node.js 22.6+, no dependencies. This repository holds the retrieval, answer and report core with a small HTTP server and the widget.
+
+```bash
+ANTHROPIC_API_KEY=... REPORT_TOKEN=... ALLOWED_ORIGINS=https://your-site.com npm start
+npm test
+```
+
+| Path | What it is |
+|---|---|
+| [`src/knowledge.ts`](src/knowledge.ts) | Chunking and BM25 retrieval |
+| [`src/assistant.ts`](src/assistant.ts) | Answers only on a good match, otherwise says so and logs the gap |
+| [`src/report.ts`](src/report.ts) | Gap and staleness report |
+| [`public/widget.js`](public/widget.js) | The one-script-tag widget |
+
 ---
 
 <div align="center">
