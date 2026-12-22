@@ -1,0 +1,12 @@
+{
+  "name": "guru",
+  "version": "0.6.0",
+  "description": "A website assistant in one script tag that answers from your own content and reports what it could not answer",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "start": "node --experimental-strip-types --no-warnings src/server.ts",
+    "test": "node --experimental-strip-types --no-warnings --test test/*.test.ts"
+  }
+}
